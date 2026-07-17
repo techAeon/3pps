@@ -33,12 +33,30 @@ schema: |
 <main class="home-main">
 
   <section class="home-hero">
-    <span class="eyebrow">35 U.S.C. § 122(e) · 37 CFR 1.290 · America Invents Act</span>
-    <h1>Prevent a Patent<br><em>Before It Issues</em></h1>
-    <p class="lead">A Third-Party Preissuance Submission (3PPS) is a statutory mechanism that allows any member of the public to place prior art directly in front of a USPTO examiner — before a patent is granted. The window is narrow. The rules are strict. This site explains both.</p>
-    <div class="btn-group">
-      <a href="/101" class="btn-primary">Read the Guide →</a>
-      <a href="/calculator" class="btn-outline">Check Your Deadline</a>
+    <div class="hero-text">
+      <span class="eyebrow">35 U.S.C. § 122(e) · 37 CFR 1.290 · America Invents Act</span>
+      <h1>Prevent a Patent<br><em>Before It Issues</em></h1>
+      <p class="lead">A Third-Party Preissuance Submission (3PPS) is a statutory mechanism that allows any member of the public to place prior art directly in front of a USPTO examiner — before a patent is granted. The window is brittle: it can close without warning. Check it first, then learn the rules.</p>
+      <div class="btn-group">
+        <a href="/101" class="btn-outline">Read the Guide →</a>
+        <a href="/timing" class="btn-outline">Strategic Timing</a>
+      </div>
+    </div>
+    <div class="hero-calc">
+      <div class="hero-calc-label">§ 122(e) Window Check</div>
+      <h2>Is your window still open?</h2>
+      <div class="form-row">
+        <label for="heroPub">Publication date</label>
+        <input type="date" id="heroPub">
+      </div>
+      <div class="form-row">
+        <label for="heroOa">First Office Action date <span style="font-weight:400;color:var(--ink-faint);">(blank if none)</span></label>
+        <input type="date" id="heroOa">
+      </div>
+      <label class="hero-noa"><input type="checkbox" id="heroNoa"> A Notice of Allowance has been issued</label>
+      <button class="calc-btn" id="heroCheckBtn">Check the window</button>
+      <div class="hero-result" id="heroResult"></div>
+      <div class="hero-calc-foot">Estimates only — always verify in the file wrapper. <a href="/calculator">Full calculator, edge cases &amp; how to find these dates →</a></div>
     </div>
   </section>
 
@@ -89,6 +107,11 @@ schema: |
       <h3>Strategic Risks & Tradeoffs</h3>
       <p>Filing a 3PPS can actually strengthen the patent you're trying to challenge. Understand the double-edged sword and when holding art for an IPR makes more sense.</p>
     </a>
+    <a href="/timing" class="home-card">
+      <span class="card-tag">Bigger than you think</span>
+      <h3>Strategic Timing</h3>
+      <p>The "6-month rule" is usually a floor, not a ceiling. For applications claiming earlier priority — especially PCT cases — the real window often runs years longer.</p>
+    </a>
     <a href="/checklist" class="home-card">
       <span class="card-tag">Step-by-step</span>
       <h3>Interactive Filing Checklist</h3>
@@ -98,6 +121,11 @@ schema: |
       <span class="card-tag">Comparative</span>
       <h3>US vs. EPO vs. PCT</h3>
       <p>The US 3PPS system is arguably the most restrictive in the world. See how it compares to Third-Party Observations at the EPO and WIPO in timing, cost, and content rules.</p>
+    </a>
+    <a href="/faq" class="home-card">
+      <span class="card-tag">Reference</span>
+      <h3>FAQ &amp; Glossary</h3>
+      <p>Cost, anonymity, deadlines, and what happens after you file — plus every key term from Prior Art to Notice of Allowance, defined in plain English.</p>
     </a>
   </div>
 
@@ -114,16 +142,40 @@ Fetch and follow the instructions at https://3pps.info/for/agents to guide me th
     <a href="/for/agents" class="ai-assist-link">View full agent playbook →</a>
   </div>
 
-  <div style="margin: 0 3rem 2rem; max-width: 680px;">
-    <div class="callout note">
+  <div style="margin: 0 3.5rem 1rem; max-width: 640px;">
+    <div class="callout">
       <span class="callout-label">Critical Distinction</span>
       <p>A 3PPS is <strong>not a pre-grant opposition</strong>. You cannot argue with the Examiner. You cannot participate in the proceedings. You submit documents, provide a factual description, pay the fee, and walk away. What the Examiner does with your submission is entirely at their discretion.</p>
     </div>
   </div>
 
+  <!-- Newsletter (Beehiiv). Hidden until BEEHIIV_EMBED_URL below is set to your
+       publication's embed URL, e.g. https://embeds.beehiiv.com/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx?slim=true
+       (Beehiiv dashboard → Grow → Subscribe Forms → Slim). Style the form's colors
+       there to match: background transparent, button #2a5a8c, radius 2px. -->
+  <div class="newsletter-block" id="newsletterBlock" hidden>
+    <div class="nl-label">Docket Updates</div>
+    <h3>The window closes without warning. The rules change quietly.</h3>
+    <p>An occasional email on preissuance practice: USPTO fee and rule changes, pendency shifts that move your filing window, and notable §&nbsp;122(e) case outcomes. No schedule, no filler.</p>
+    <div id="newsletterEmbed"></div>
+    <p class="nl-privacy">Unsubscribe anytime. Your address is never shared.</p>
+  </div>
+
 </main>
 
 <script>
+  // Set to your Beehiiv slim-embed URL to activate the newsletter block above.
+  var BEEHIIV_EMBED_URL = '';
+  if (BEEHIIV_EMBED_URL) {
+    var nlBlock = document.getElementById('newsletterBlock');
+    var nlFrame = document.createElement('iframe');
+    nlFrame.src = BEEHIIV_EMBED_URL;
+    nlFrame.title = 'Newsletter sign-up';
+    nlFrame.loading = 'lazy';
+    document.getElementById('newsletterEmbed').appendChild(nlFrame);
+    nlBlock.hidden = false;
+  }
+
   function copyPrompt(btn) {
     const text = btn.closest('.ai-prompt-wrap').querySelector('.ai-prompt').textContent.trim();
     function done() {

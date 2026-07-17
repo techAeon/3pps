@@ -9,6 +9,7 @@
     { title: 'Drafting Guide', url: '/drafting', desc: 'How to write a compliant Concise Description. Factual only — no legal arguments.' },
     { title: 'Filing Checklist', url: '/checklist', desc: '22-item checklist covering timing, document prep, fees, and Patent Center submission.' },
     { title: 'Strategic Risks', url: '/strategy', desc: 'Should you file a 3PPS or hold art for IPR? The double-edged sword explained.' },
+    { title: 'Strategic Timing', url: '/timing', desc: 'The 6-month rule is a floor, not a ceiling. PCT and priority-claiming windows often run years longer.' },
     { title: 'International Comparison', url: '/international', desc: 'US Third-Party Observations vs EPO and PCT. Cost, timing, and content rules compared.' },
     { title: 'Glossary', url: '/glossary', desc: 'Patent law terms defined: Prior Art, Notice of Allowance, IPR, estoppel, and more.' },
     { title: 'FAQ', url: '/faq', desc: 'How much does a 3PPS cost? Can I remain anonymous? What happens after I file?' },

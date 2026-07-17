@@ -32,7 +32,7 @@
 
       <!-- 1. Brand -->
       <div class="sb-brand">
-        <a href="/" class="sb-logo">3<span>PPS</span><span class="sb-logo-tld">.info</span></a>
+        <a href="/" class="sb-logo"><span class="logo-mark" aria-hidden="true">{<span class="lm-s">§</span>}</span>3<span>PPS</span><span class="sb-logo-tld">.info</span></a>
         <button class="sb-close" id="sbClose" aria-label="Close menu">✕</button>
       </div>
 
@@ -83,6 +83,16 @@
               <li><a href="#3pps-vs-ipr">3PPS vs. IPR</a></li>
               <li><a href="#estoppel">The Estoppel Question</a></li>
               <li><a href="#decision-framework">Decision Framework</a></li>
+            </ul>{% endif %}
+          </li>
+          <li>
+            <a href="/timing" class="{% if navActive == 'timing' %}active{% endif %}">Strategic Timing</a>
+            {% if navActive == 'timing' %}<ul class="sb-subnav">
+              <li><a href="#later-of">The "Later Of" Clause</a></li>
+              <li><a href="#pendency">Where the First OA Lands</a></li>
+              <li><a href="#priority-effect">The Priority-Claim Effect</a></li>
+              <li><a href="#pct-window">The PCT Window</a></li>
+              <li><a href="#when-to-file">When Within the Window</a></li>
             </ul>{% endif %}
           </li>
           <li>
@@ -163,7 +173,7 @@
 
       <!-- Mobile top bar — just logo + hamburger, no wasted space -->
       <div class="mobile-bar">
-        <a href="/" class="sb-logo">3<span>PPS</span><span class="sb-logo-tld">.info</span></a>
+        <a href="/" class="sb-logo"><span class="logo-mark" aria-hidden="true">{<span class="lm-s">§</span>}</span>3<span>PPS</span><span class="sb-logo-tld">.info</span></a>
         <button class="mobile-open-btn" id="mobileOpenBtn" aria-label="Open menu">☰ Menu</button>
       </div>
       <div class="mobile-overlay" id="mobileOverlay"></div>
@@ -195,7 +205,7 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <span>© 2025 3PPS.info. All rights reserved.</span>
+          <span>© 2026 3PPS.info. All rights reserved.</span>
           <span>Built to demystify 35 U.S.C. § 122(e)</span>
         </div>
       </footer>

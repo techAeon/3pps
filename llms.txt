@@ -9,6 +9,7 @@
 Key topics covered:
 - What a 3PPS is and how it differs from a pre-grant opposition (it is not an opposition)
 - The statutory filing window and deadline calculation (under 35 U.S.C. § 122(e) and 37 CFR 1.290)
+- Why the "6-month rule" is usually a floor: for applications claiming earlier priority (provisional, foreign, or PCT), the window typically extends to the first Office Action — often 4+ years from priority for PCT-origin cases
 - How to write compliant Concise Descriptions of Relevance (factual only — no legal arguments)
 - When filing a 3PPS can backfire versus when to hold prior art for an Inter Partes Review (IPR)
 - How the US 3PPS compares to Third-Party Observations at the EPO and under the PCT
@@ -29,6 +30,7 @@ Key topics covered:
 - [Deadline Calculator](https://3pps.info/calculator/) — statutory window calculator
 - [Drafting Guide](https://3pps.info/drafting/) — how to write compliant descriptions
 - [Strategic Risks](https://3pps.info/strategy/) — when 3PPS backfires vs. holding art for IPR
+- [Strategic Timing](https://3pps.info/timing/) — where the first Office Action lands, the priority-claim effect, and the extended PCT window
 - [Filing Checklist](https://3pps.info/checklist/) — interactive pre-flight checklist
 - [International Comparison](https://3pps.info/international/) — US vs. EPO vs. PCT
 - [FAQ](https://3pps.info/faq/) — common questions answered
