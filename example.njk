@@ -1,0 +1,122 @@
+---
+layout: base.njk
+title: "Worked Example: A Complete 3PPS Filing, Annotated"
+description: A complete, annotated Third-Party Preissuance Submission — the PTO/SB/429 cover sheet, a compliant Concise Description of Relevance, the element mapping behind it, and what the file wrapper shows afterward.
+navActive: "example"
+seoTitle: "3PPS Worked Example — Sample Concise Description & PTO/SB/429"
+pageRelated: "<ul class=\"sidebar-nav\"><li><a href=\"/drafting\">Drafting Guide</a></li><li><a href=\"/checklist\">Filing Checklist</a></li><li><a href=\"/prior-art\">Finding Prior Art</a></li></ul>"
+permalink: /example/index.html
+schema2: |
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "3PPS Worked Example — Sample Concise Description & PTO/SB/429",
+    "description": "A complete, annotated Third-Party Preissuance Submission: cover sheet walkthrough, compliant Concise Description of Relevance, element mapping, and post-filing outcomes.",
+    "url": "https://3pps.info/example/",
+    "dateModified": "2026-07-17",
+    "datePublished": "2026-07-17",
+    "author": {
+      "@type": "Person",
+      "name": "Kieran O'Leary",
+      "url": "https://kieranjoleary.com",
+      "jobTitle": "U.S. Patent Attorney"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "3PPS.info",
+      "url": "https://3pps.info"
+    }
+  }
+---
+
+<main class="main-content">
+    <div class="page-header">
+      <div class="breadcrumb">3PPS.info / worked-example</div>
+      <h1>Worked Example</h1>
+      <p class="page-subtitle">A complete 3PPS filing from start to finish — the cover sheet, a compliant Concise Description, the mapping behind it, and what the file wrapper shows afterward.</p>
+      <div class="page-meta" style="margin-bottom:0;">Last reviewed July 17, 2026 · by <a href="/about">Kieran O’Leary, U.S. patent attorney</a></div>
+    </div>
+
+    <div class="callout tldr"><span class="callout-label">TL;DR</span><p>Below is every piece of a compliant submission: the scenario, the PTO/SB/429 fields, a full Concise Description built from an element mapping, and the three possible aftermaths (entered, refused, cited). The parties and documents are invented for teaching; the structure is exactly what you file.</p></div>
+
+    <div class="callout warning">
+      <span class="callout-label">Illustrative Example</span>
+      <p>The application, references, names, and numbers below are <strong>fictional</strong>, chosen to make the mechanics concrete. Do not copy the citations. Real submissions from real file wrappers are public — <a href="#find-real">here's how to find them</a>.</p>
+    </div>
+
+    <section id="scenario">
+      <h2>The Scenario</h2>
+      <p>Your company sells an electric bicycle conversion kit. You discover published application <strong>US 2025/0123456 A1</strong>, "Motor-Assisted Wheel Hub with Integrated Battery," claiming a hub assembly you believe was on the market years before the application's 2023 priority date. The independent claim recites: <em>a wheel hub comprising (a) an electric motor within the hub shell, (b) a battery integrated in the hub shell, and (c) a controller that varies motor output based on rider torque</em>.</p>
+      <p>Your <a href="/prior-art">prior art search</a> turns up two references that predate the priority date:</p>
+      <ul>
+        <li><strong>Reference 1:</strong> US Patent 8,987,654 ("Nakamura"), filed 2013 — discloses a hub motor with an internal battery.</li>
+        <li><strong>Reference 2:</strong> "TorqueDrive H2 Owner's Manual" (2019), a product manual archived online — describes torque-responsive motor control in a hub unit.</li>
+      </ul>
+      <p>The <a href="/calculator">calculator</a> confirms the window is open (published 4 months ago, no Office Action yet). Two references, first submission: the § 1.290(g) exemption applies — <strong>$0 fee</strong>.</p>
+    </section>
+
+    <section id="the-form">
+      <h2>The Cover Sheet: Form PTO/SB/429</h2>
+      <p>The <a href="https://www.uspto.gov/patent/forms/forms-patent-applications-filed-or-after-september-16-2012" target="_blank" rel="noopener">PTO/SB/429 ↗</a> is administrative — it identifies the target application and lists what you're submitting. In Patent Center, most of this is entered as web-form fields rather than a paper form, but the content is the same:</p>
+      <table class="ref-table">
+        <thead>
+          <tr><th>Field</th><th>What goes there (our example)</th><th>Watch out for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Application number</td><td>17/987,654</td><td>The <em>application</em> number, not the publication number. Both appear on the published application's front page.</td></tr>
+          <tr><td>First named inventor / title</td><td>As shown on the published application</td><td>Copy exactly — mismatches cause processing delays.</td></tr>
+          <tr><td>Documents listed</td><td>1. US 8,987,654 (patent — identified by number only)<br>2. TorqueDrive H2 Owner's Manual, 2019 (NPL — full PDF attached)</td><td>US patents: number only. Non-patent literature: full copy required, plus evidence of its publication date if not printed on it.</td></tr>
+          <tr><td>Concise description</td><td>Attached as a separate document (next section)</td><td>One description per reference. This is where filings fail.</td></tr>
+          <tr><td>Fee</td><td>$0 — first submission by this party, ≤3 documents</td><td>The exemption requires the accompanying statement; it isn't automatic.</td></tr>
+          <tr><td>Statements</td><td>Timeliness under § 122(e); filer is not the applicant and has no duty to assign to the applicant</td><td>Required. The filer's <em>identity</em> is not — anonymous filing is permitted.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="the-description">
+      <h2>The Concise Description of Relevance</h2>
+      <p>Built with the <a href="/drafting#mapping-technique">mapping technique</a>: first a private claim-element table, then prose that states only locations and contents. Here is the mapping for Reference 1:</p>
+      <table class="ref-table">
+        <thead>
+          <tr><th>Claim element (US 2025/0123456, claim 1)</th><th>Location in Nakamura (US 8,987,654)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(a) electric motor within the hub shell</td><td>Fig. 2, item 24; col. 3, lines 40–55</td></tr>
+          <tr><td>(b) battery integrated in the hub shell</td><td>Fig. 2, item 30; col. 4, lines 10–22</td></tr>
+          <tr><td>(c) torque-responsive controller</td><td>— (supplied by Reference 2)</td></tr>
+        </tbody>
+      </table>
+      <p>And the description as filed — note that it never says what the Examiner should conclude:</p>
+      <div style="background: var(--bg-warm); border: 1px solid var(--rule); border-radius: 2px; padding: 1.25rem; margin: 1rem 0;">
+        <p style="font-family: var(--mono); font-size: 0.85rem; color: var(--ink); line-height: 1.8; margin:0;">
+          <strong>Document 1 — US 8,987,654 (Nakamura), issued Mar. 3, 2015.</strong><br>
+          Nakamura discloses a bicycle wheel hub assembly (Fig. 2). An electric motor (item 24) is located within the hub shell; column 3, lines 40–55 state "the stator and rotor are housed entirely within the hub shell (22)." A battery pack (item 30) is integrated inside the same hub shell; column 4, lines 10–22 describe "battery cells (30) arranged annularly within shell (22), sharing the enclosure with motor (24)."<br><br>
+          <strong>Document 2 — TorqueDrive H2 Owner's Manual (TorqueDrive GmbH, 2019), 44 pages.</strong><br>
+          The manual describes the TorqueDrive H2 hub drive unit. Page 12 states "the integrated controller measures rider torque at the axle 500 times per second and scales motor assistance proportionally." Page 13, Figure 7 shows the controller board mounted inside the hub housing. Page 3 identifies the publication date as "© 2019, Rev. B." Page 12 further states the H2 unit "retrofits any standard hub-motor wheel, including internally batteried hubs."
+        </p>
+      </div>
+      <p>Why this passes review: every sentence is a location plus a quotation or factual paraphrase. The final sentence of Document 2 places the two references in the same context <em>using the document's own words</em> — the compliant way to suggest a combination without ever writing "it would be obvious to combine."</p>
+      <p>What would sink it: adding a sentence like <em>"Together these references disclose every element of claim 1, which is therefore anticipated."</em> That single sentence converts a compliant filing into one of the <a href="/drafting">23% that get refused</a>.</p>
+    </section>
+
+    <section id="what-happens">
+      <h2>What Happens After — Three Endings</h2>
+      <h3>1. Entered</h3>
+      <p>Within a few weeks, the file wrapper shows the submission documents with an entry such as "Third-Party Submission Under Rule 290 — Entered." The references now appear on the application's list of cited art, and the Examiner must consider them in the next Office Action. You are not notified — you see it by checking Patent Center.</p>
+      <h3>2. Refused entry</h3>
+      <p>If the submission is non-compliant (arguments in the description, missing translation, late filing), the wrapper shows a notification of non-compliance and the documents are not entered. There is no correction procedure — you may refile properly <em>only if the window is still open</em>, which is why the <a href="/checklist">checklist</a> exists.</p>
+      <h3>3. Cited in a rejection</h3>
+      <p>The outcome you're hoping for: a later Office Action lists your reference on the citation form (PTO-892) and uses it as the basis of a rejection — in our example, "Claims 1–8 rejected over Nakamura in view of TorqueDrive H2." From there the applicant must respond, typically by arguing or narrowing. Remember the <a href="/strategy">double-edged sword</a>: a narrowed claim that survives is presumed valid over your art.</p>
+    </section>
+
+    <section id="find-real">
+      <h2>Finding Real Examples in Patent Center</h2>
+      <p>Every accepted 3PPS is public. To study real filings:</p>
+      <ol>
+        <li>Open <a href="https://patentcenter.uspto.gov" target="_blank" rel="noopener">Patent Center ↗</a> and pull up any application of interest, then open "Documents &amp; Transactions."</li>
+        <li>Look for document codes/descriptions containing <strong>"3rd Party"</strong> or <strong>"Rule 290"</strong> — e.g., the concise description, the SB/429, and the entry/non-compliance notices all appear as separate entries.</li>
+        <li>Compare an entered submission's description against a refused one — the difference is almost always argumentative language.</li>
+      </ol>
+      <p>Applications in crowded software and consumer-electronics art units are the richest hunting ground, since that's where most submissions are filed.</p>
+    </section>
+  </main>

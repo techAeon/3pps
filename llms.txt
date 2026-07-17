@@ -13,7 +13,7 @@ Key topics covered:
 - How to write compliant Concise Descriptions of Relevance (factual only — no legal arguments)
 - When filing a 3PPS can backfire versus when to hold prior art for an Inter Partes Review (IPR)
 - How the US 3PPS compares to Third-Party Observations at the EPO and under the PCT
-- Filing costs: free for first-time filers submitting 3 or fewer documents; $180 for subsequent filings
+- Filing costs: free for a party's first submission of 3 or fewer documents per application; otherwise $195 per 10 documents ($78 small entity) under 37 CFR 1.17(o), per the fee schedule effective January 19, 2025
 
 ## Key Facts
 
@@ -29,13 +29,16 @@ Key topics covered:
 - [3PPS 101: The Workflow](https://3pps.info/101/) — 4-step process guide
 - [Deadline Calculator](https://3pps.info/calculator/) — statutory window calculator
 - [Drafting Guide](https://3pps.info/drafting/) — how to write compliant descriptions
+- [Finding Prior Art](https://3pps.info/prior-art/) — where to search, proving publication dates, element-driven search technique
+- [Worked Example](https://3pps.info/example/) — a complete annotated filing: cover sheet, compliant Concise Description, and post-filing outcomes
 - [Strategic Risks](https://3pps.info/strategy/) — when 3PPS backfires vs. holding art for IPR
 - [Strategic Timing](https://3pps.info/timing/) — where the first Office Action lands, the priority-claim effect, and the extended PCT window
 - [Filing Checklist](https://3pps.info/checklist/) — interactive pre-flight checklist
 - [International Comparison](https://3pps.info/international/) — US vs. EPO vs. PCT
 - [FAQ](https://3pps.info/faq/) — common questions answered
 - [Glossary](https://3pps.info/glossary/) — key patent law terms in plain English
-- [About](https://3pps.info/about/) — about this site and its author
+- [Updates](https://3pps.info/updates/) — dated log of fee verifications and corrections
+- [About](https://3pps.info/about/) — about this site and its author (a U.S. patent attorney)
 
 ## Author
 

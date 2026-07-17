@@ -66,6 +66,16 @@
             </ul>{% endif %}
           </li>
           <li>
+            <a href="/prior-art" class="{% if navActive == 'priorart' %}active{% endif %}">Finding Prior Art</a>
+            {% if navActive == 'priorart' %}<ul class="sb-subnav">
+              <li><a href="#what-counts">What Counts as Prior Art</a></li>
+              <li><a href="#where-to-search">Where to Search</a></li>
+              <li><a href="#dating">Proving the Date</a></li>
+              <li><a href="#technique">Search Technique</a></li>
+              <li><a href="#next-steps">From Search to Filing</a></li>
+            </ul>{% endif %}
+          </li>
+          <li>
             <a href="/drafting" class="{% if navActive == 'drafting' %}active{% endif %}">Drafting Guide</a>
             {% if navActive == 'drafting' %}<ul class="sb-subnav">
               <li><a href="#the-requirement">The Requirement</a></li>
@@ -74,6 +84,16 @@
               <li><a href="#mapping-technique">The Mapping Technique</a></li>
               <li><a href="#common-mistakes">Common Mistakes</a></li>
               <li><a href="#template">Description Template</a></li>
+            </ul>{% endif %}
+          </li>
+          <li>
+            <a href="/example" class="{% if navActive == 'example' %}active{% endif %}">Worked Example</a>
+            {% if navActive == 'example' %}<ul class="sb-subnav">
+              <li><a href="#scenario">The Scenario</a></li>
+              <li><a href="#the-form">The Cover Sheet (SB/429)</a></li>
+              <li><a href="#the-description">The Concise Description</a></li>
+              <li><a href="#what-happens">What Happens After</a></li>
+              <li><a href="#find-real">Finding Real Examples</a></li>
             </ul>{% endif %}
           </li>
           <li>
@@ -145,6 +165,7 @@
             </ul>{% endif %}
           </li>
           <li><a href="/faq" class="{% if navActive == 'faq' %}active{% endif %}">FAQ</a></li>
+          <li><a href="/updates" class="{% if navActive == 'updates' %}active{% endif %}">Updates</a></li>
           <li><a href="/about" class="{% if navActive == 'about' %}active{% endif %}">About</a></li>
           <li><a href="/for/agents" class="{% if navActive == 'for-agents' %}active{% endif %}">For AI Agents</a></li>
           <li><a href="https://www.uspto.gov" target="_blank" rel="noopener" class="sb-external">USPTO Official ↗</a></li>
@@ -192,9 +213,11 @@
             <h4>Resources</h4>
             <ul>
               <li><a href="/101">3PPS Guide</a></li>
+              <li><a href="/example">Worked Example</a></li>
               <li><a href="/checklist">Filing Checklist</a></li>
               <li><a href="/faq">FAQ</a></li>
               <li><a href="/glossary">Glossary</a></li>
+              <li><a href="/updates">Updates</a></li>
               <li><a href="/about">About</a></li>
               <li><a href="https://www.uspto.gov" target="_blank" rel="noopener">USPTO Official ↗</a></li>
             </ul>

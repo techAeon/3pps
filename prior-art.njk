@@ -1,0 +1,103 @@
+---
+layout: base.njk
+title: "Finding Prior Art: A Search Guide for Non-Professionals"
+description: How to find prior art for a Third-Party Preissuance Submission — where to search patents and non-patent literature, how to prove publication dates, and how to search by claim element.
+navActive: "priorart"
+seoTitle: "How to Find Prior Art Against a Patent Application"
+pageRelated: "<ul class=\"sidebar-nav\"><li><a href=\"/example\">Worked Example</a></li><li><a href=\"/drafting\">Drafting Guide</a></li><li><a href=\"/glossary#term-prior-art\">Prior Art (Glossary)</a></li></ul>"
+permalink: /prior-art/index.html
+schema2: |
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Find Prior Art Against a Patent Application",
+    "description": "Where to search patents and non-patent literature, how to prove publication dates, and how to search by claim element for a USPTO Third-Party Preissuance Submission.",
+    "url": "https://3pps.info/prior-art/",
+    "dateModified": "2026-07-17",
+    "datePublished": "2026-07-17",
+    "author": {
+      "@type": "Person",
+      "name": "Kieran O'Leary",
+      "url": "https://kieranjoleary.com",
+      "jobTitle": "U.S. Patent Attorney"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "3PPS.info",
+      "url": "https://3pps.info"
+    }
+  }
+---
+
+<main class="main-content">
+    <div class="page-header">
+      <div class="breadcrumb">3PPS.info / finding-prior-art</div>
+      <h1>Finding Prior Art</h1>
+      <p class="page-subtitle">The submission is the easy part — the search is where cases are won. Where to look, how to look, and how to prove what you find was actually public.</p>
+      <div class="page-meta" style="margin-bottom:0;">Last reviewed July 17, 2026 · by <a href="/about">Kieran O’Leary, U.S. patent attorney</a></div>
+    </div>
+
+    <div class="callout tldr"><span class="callout-label">TL;DR</span><p>Search by claim element, not by product name. Cover patents (Google Patents, Espacenet, Patentscope) and non-patent literature (papers, manuals, datasheets, archived web pages). Everything must predate the application's <em>earliest effective priority date</em>, and for anything without a printed date you'll need evidence — the Wayback Machine is your friend.</p></div>
+
+    <section id="what-counts">
+      <h2>What Counts (and What Doesn't)</h2>
+      <p>For a 3PPS you may submit only <strong>patents, published patent applications, and printed publications</strong> — documents. A "printed publication" is broad: academic papers, textbooks, product manuals, datasheets, standards documents, conference slides, catalogs, and web pages all qualify <em>if they were publicly accessible</em> before the critical date.</p>
+      <p>Two hard limits:</p>
+      <ul>
+        <li><strong>The date.</strong> The reference must qualify as prior art against the application — as a working rule, look for material published before the application's <strong>earliest priority date</strong> (shown on the front page of the published application as "related/priority data"). Material dated between the priority date and the filing date raises complications a practitioner should assess.</li>
+        <li><strong>Documents only.</strong> A product that was on sale is not itself submittable — but its <em>manual, datasheet, or archived product page</em> is. Physical devices, videos, testimony, and declarations cannot go into a 3PPS.</li>
+      </ul>
+    </section>
+
+    <section id="where-to-search">
+      <h2>Where to Search</h2>
+      <table class="ref-table">
+        <thead>
+          <tr><th>Source</th><th>What it covers</th><th>Best for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="https://patents.google.com" target="_blank" rel="noopener">Google Patents ↗</a></td><td>Worldwide patents + scholar links, full-text search</td><td>First pass; "similar documents" and citation chaining</td></tr>
+          <tr><td><a href="https://worldwide.espacenet.com" target="_blank" rel="noopener">Espacenet ↗</a></td><td>140M+ patent documents (EPO)</td><td>Classification (CPC) browsing; foreign art</td></tr>
+          <tr><td><a href="https://patentscope.wipo.int" target="_blank" rel="noopener">Patentscope ↗</a></td><td>PCT applications (WIPO)</td><td>PCT filings and their search reports</td></tr>
+          <tr><td><a href="https://ppubs.uspto.gov/pubwebapp/" target="_blank" rel="noopener">USPTO Patent Public Search ↗</a></td><td>US patents & applications</td><td>Precise US searching with examiner-grade syntax</td></tr>
+          <tr><td>Google Scholar / IEEE / ACM / arXiv</td><td>Academic literature</td><td>Non-patent art in technical fields; arXiv timestamps are strong date evidence</td></tr>
+          <tr><td><a href="https://web.archive.org" target="_blank" rel="noopener">Wayback Machine ↗</a></td><td>Archived web pages</td><td>Old product pages, manuals, spec sheets — with crawl-date evidence built in</td></tr>
+          <tr><td>Standards bodies (IETF, IEEE, ETSI, ISO)</td><td>RFCs, standards, working drafts</td><td>Networking/telecom/software claims; RFCs are dated and archived</td></tr>
+          <tr><td>Manufacturer sites, FCC filings, manualslib-style archives</td><td>Product documentation</td><td>Consumer hardware; FCC test reports are dated government records</td></tr>
+        </tbody>
+      </table>
+      <p>Don't forget the shortcut: the application's own <strong>front page and search report</strong>. The references already cited tell you which classification codes the Examiner considers relevant — start your own search in the same CPC classes.</p>
+    </section>
+
+    <section id="dating">
+      <h2>Proving the Date</h2>
+      <p>A reference is only useful if the USPTO can see it was publicly available before the critical date. Patents and published applications carry official dates — nothing to prove. For everything else:</p>
+      <ul>
+        <li><strong>Printed date on the document.</strong> A copyright year, revision date, or journal issue date on the face of the document is usually sufficient. (In the <a href="/example">worked example</a>, the manual's "© 2019, Rev. B" line does this work.)</li>
+        <li><strong>Wayback Machine captures.</strong> An archived copy with a crawl date is standard evidence for web material. Save the archive URL and include the capture date in your description of the document.</li>
+        <li><strong>Library or database records.</strong> Journal indexing dates, ISBN records, and conference proceedings front matter.</li>
+      </ul>
+      <div class="callout warning">
+        <span class="callout-label">Undated Documents Sink Submissions</span>
+        <p>A perfect technical disclosure with no provable date can be given no weight. Before you build a filing around a reference, make sure the date question is answered on the face of the document or by an archive record you can attach.</p>
+      </div>
+    </section>
+
+    <section id="technique">
+      <h2>Search Technique: Elements, Not Titles</h2>
+      <p>The most common amateur mistake is searching for the invention's name or the product category. Patents are granted on <em>claim language</em>, so search the way claims are written:</p>
+      <ol>
+        <li><strong>Decompose the independent claim</strong> into its elements — the same first step as the <a href="/drafting#mapping-technique">drafting mapping technique</a>. Three to six elements is typical.</li>
+        <li><strong>Search element combinations, with synonyms.</strong> A "controller that varies motor output based on rider torque" is also "torque sensor pedal assist," "pedelec proportional control," "cadence-torque motor controller." Engineers, marketers, and patent drafters use different vocabularies — cover all three.</li>
+        <li><strong>Chain citations.</strong> Every close patent you find links backward (its references) and forward (who cites it). Two or three hops from one good hit usually maps the whole field.</li>
+        <li><strong>Browse the classification.</strong> Find the CPC code on your best hit and browse adjacent documents in that class — this surfaces art that keyword searches miss entirely.</li>
+        <li><strong>Go where the engineers were.</strong> For software: RFCs, GitHub release histories, conference talks. For hardware: teardowns, FCC filings, distributor datasheets. The killer reference is often a document nobody ever indexed as "patent literature."</li>
+      </ol>
+      <p>You're looking for references that disclose <em>specific claim elements at specific locations</em> — because that's what your <a href="/drafting">Concise Description</a> has to cite, and mapped submissions measurably <a href="/strategy#double-edged">outperform unmapped ones</a>.</p>
+    </section>
+
+    <section id="next-steps">
+      <h2>From Search to Filing</h2>
+      <p>Once you have candidate references: rank them, check the <a href="/calculator">window</a>, decide <a href="/strategy">whether filing now is actually the right move</a> (a single silver-bullet reference may be worth holding for an IPR), then build the mapping and description per the <a href="/drafting">Drafting Guide</a> — or walk through the whole thing concretely in the <a href="/example">Worked Example</a>.</p>
+    </section>
+  </main>

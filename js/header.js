@@ -7,6 +7,9 @@
     { title: '3PPS 101: The Workflow', url: '/101', desc: 'How to submit prior art to the USPTO. 4-step process, required documents, fees.' },
     { title: 'Deadline Calculator', url: '/calculator', desc: 'Is the 3PPS filing window still open? Calculate your statutory deadline under 35 U.S.C. § 122(e).' },
     { title: 'Drafting Guide', url: '/drafting', desc: 'How to write a compliant Concise Description. Factual only — no legal arguments.' },
+    { title: 'Finding Prior Art', url: '/prior-art', desc: 'Where to search patents and non-patent literature, proving dates, element-driven technique.' },
+    { title: 'Worked Example', url: '/example', desc: 'A complete annotated 3PPS filing: cover sheet, compliant description, and aftermath.' },
+    { title: 'Updates & Corrections', url: '/updates', desc: 'Dated log of fee verifications, data refreshes, and corrections.' },
     { title: 'Filing Checklist', url: '/checklist', desc: '22-item checklist covering timing, document prep, fees, and Patent Center submission.' },
     { title: 'Strategic Risks', url: '/strategy', desc: 'Should you file a 3PPS or hold art for IPR? The double-edged sword explained.' },
     { title: 'Strategic Timing', url: '/timing', desc: 'The 6-month rule is a floor, not a ceiling. PCT and priority-claiming windows often run years longer.' },
@@ -24,10 +27,10 @@
     { title: 'Office Action', url: '/glossary#term-office-action', desc: 'USPTO examiner document accepting or rejecting claims. First OA date affects 3PPS deadline.' },
     { title: 'Estoppel', url: '/glossary#term-estoppel', desc: 'Legal doctrine preventing re-arguing prior positions. Practical estoppel risk in 3PPS filings.' },
     // FAQ items
-    { title: 'FAQ: Cost of submitting prior art', url: '/faq#faq-cost', desc: 'Free for first 3 items on first submission. $180 small entity / $360 large entity thereafter.' },
+    { title: 'FAQ: Cost of submitting prior art', url: '/faq#faq-cost', desc: 'Free for first 3 items on first submission. $195 ($78 small entity) per 10 items thereafter.' },
     { title: 'FAQ: Can I remain anonymous?', url: '/faq#faq-anonymity', desc: 'Yes. Anonymous filing is explicitly permitted under 37 CFR 1.290.' },
     { title: 'FAQ: 3PPS deadline', url: '/faq#faq-timing', desc: 'Earlier of NOA or the later of 6 months post-publication / first Office Action date.' },
-    { title: 'FAQ: 3PPS vs IPR', url: '/faq#faq-outcome', desc: 'Pre-grant vs post-grant. $0–$180 vs $30k+. Anonymous vs named party. Facts only vs full arguments.' },
+    { title: 'FAQ: 3PPS vs IPR', url: '/faq#faq-outcome', desc: 'Pre-grant vs post-grant. $0–$195 vs $30k+. Anonymous vs named party. Facts only vs full arguments.' },
   ];
 
   // ─── Search UI ────────────────────────────────────────────────────────────────
