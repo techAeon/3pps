@@ -32,7 +32,7 @@
 
       <!-- 1. Brand -->
       <div class="sb-brand">
-        <a href="/" class="sb-logo">3<span>PPS</span><span class="sb-logo-tld">.info</span></a>
+        <a href="/" class="sb-logo"><span class="logo-mark" aria-hidden="true">{<span class="lm-s">§</span>}</span>3<span>PPS</span><span class="sb-logo-tld">.info</span></a>
         <button class="sb-close" id="sbClose" aria-label="Close menu">✕</button>
       </div>
 
@@ -66,6 +66,16 @@
             </ul>{% endif %}
           </li>
           <li>
+            <a href="/prior-art" class="{% if navActive == 'priorart' %}active{% endif %}">Finding Prior Art</a>
+            {% if navActive == 'priorart' %}<ul class="sb-subnav">
+              <li><a href="#what-counts">What Counts as Prior Art</a></li>
+              <li><a href="#where-to-search">Where to Search</a></li>
+              <li><a href="#dating">Proving the Date</a></li>
+              <li><a href="#technique">Search Technique</a></li>
+              <li><a href="#next-steps">From Search to Filing</a></li>
+            </ul>{% endif %}
+          </li>
+          <li>
             <a href="/drafting" class="{% if navActive == 'drafting' %}active{% endif %}">Drafting Guide</a>
             {% if navActive == 'drafting' %}<ul class="sb-subnav">
               <li><a href="#the-requirement">The Requirement</a></li>
@@ -77,12 +87,32 @@
             </ul>{% endif %}
           </li>
           <li>
+            <a href="/example" class="{% if navActive == 'example' %}active{% endif %}">Worked Example</a>
+            {% if navActive == 'example' %}<ul class="sb-subnav">
+              <li><a href="#scenario">The Scenario</a></li>
+              <li><a href="#the-form">The Cover Sheet (SB/429)</a></li>
+              <li><a href="#the-description">The Concise Description</a></li>
+              <li><a href="#what-happens">What Happens After</a></li>
+              <li><a href="#find-real">Finding Real Examples</a></li>
+            </ul>{% endif %}
+          </li>
+          <li>
             <a href="/strategy" class="{% if navActive == 'strategy' %}active{% endif %}">Strategic Risks</a>
             {% if navActive == 'strategy' %}<ul class="sb-subnav">
               <li><a href="#double-edged">The Double-Edged Sword</a></li>
               <li><a href="#3pps-vs-ipr">3PPS vs. IPR</a></li>
               <li><a href="#estoppel">The Estoppel Question</a></li>
               <li><a href="#decision-framework">Decision Framework</a></li>
+            </ul>{% endif %}
+          </li>
+          <li>
+            <a href="/timing" class="{% if navActive == 'timing' %}active{% endif %}">Strategic Timing</a>
+            {% if navActive == 'timing' %}<ul class="sb-subnav">
+              <li><a href="#later-of">The "Later Of" Clause</a></li>
+              <li><a href="#pendency">Where the First OA Lands</a></li>
+              <li><a href="#priority-effect">The Priority-Claim Effect</a></li>
+              <li><a href="#pct-window">The PCT Window</a></li>
+              <li><a href="#when-to-file">When Within the Window</a></li>
             </ul>{% endif %}
           </li>
           <li>
@@ -135,6 +165,7 @@
             </ul>{% endif %}
           </li>
           <li><a href="/faq" class="{% if navActive == 'faq' %}active{% endif %}">FAQ</a></li>
+          <li><a href="/updates" class="{% if navActive == 'updates' %}active{% endif %}">Updates</a></li>
           <li><a href="/about" class="{% if navActive == 'about' %}active{% endif %}">About</a></li>
           <li><a href="/for/agents" class="{% if navActive == 'for-agents' %}active{% endif %}">For AI Agents</a></li>
           <li><a href="https://www.uspto.gov" target="_blank" rel="noopener" class="sb-external">USPTO Official ↗</a></li>
@@ -163,7 +194,7 @@
 
       <!-- Mobile top bar — just logo + hamburger, no wasted space -->
       <div class="mobile-bar">
-        <a href="/" class="sb-logo">3<span>PPS</span><span class="sb-logo-tld">.info</span></a>
+        <a href="/" class="sb-logo"><span class="logo-mark" aria-hidden="true">{<span class="lm-s">§</span>}</span>3<span>PPS</span><span class="sb-logo-tld">.info</span></a>
         <button class="mobile-open-btn" id="mobileOpenBtn" aria-label="Open menu">☰ Menu</button>
       </div>
       <div class="mobile-overlay" id="mobileOverlay"></div>
@@ -182,9 +213,11 @@
             <h4>Resources</h4>
             <ul>
               <li><a href="/101">3PPS Guide</a></li>
+              <li><a href="/example">Worked Example</a></li>
               <li><a href="/checklist">Filing Checklist</a></li>
               <li><a href="/faq">FAQ</a></li>
               <li><a href="/glossary">Glossary</a></li>
+              <li><a href="/updates">Updates</a></li>
               <li><a href="/about">About</a></li>
               <li><a href="https://www.uspto.gov" target="_blank" rel="noopener">USPTO Official ↗</a></li>
             </ul>
@@ -195,7 +228,7 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <span>© 2025 3PPS.info. All rights reserved.</span>
+          <span>© 2026 3PPS.info. All rights reserved.</span>
           <span>Built to demystify 35 U.S.C. § 122(e)</span>
         </div>
       </footer>

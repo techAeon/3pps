@@ -24,6 +24,7 @@ permalink: /calculator/index.html
       <div class="breadcrumb">3PPS.info / deadline-calculator</div>
       <h1>Statutory Deadline Calculator</h1>
       <p class="page-subtitle">The filing window for 3PPS is "brittle." Use this tool to determine whether the window is still open.</p>
+      <div class="page-meta" style="margin-bottom:0;">Last reviewed July 17, 2026 · by <a href="/about">Kieran O’Leary, U.S. patent attorney</a></div>
     </div>
 
     <div class="callout tldr"><span class="callout-label">TL;DR</span><p>Your deadline is the earlier of: (a) a Notice of Allowance, or (b) the later of 6 months post-publication or the first Office Action date. Enter your dates below to check instantly.</p></div>
@@ -44,28 +45,80 @@ permalink: /calculator/index.html
         <span class="callout-label">The "Brittle" Window Explained</span>
         <p>The Notice of Allowance is a hard stop — it can arrive at <em>any time</em> with no warning. If an NOA is issued, the window closes <strong>immediately</strong>. This is why practitioners call the window "brittle." Do not wait.</p>
       </div>
-      <div style="margin: 1.5rem 0; padding: 1.25rem; background: var(--bg-warm); border: 1px solid var(--rule); border-radius: 2px;">
-        <h4 style="margin-top:0; font-size:0.8rem;">Visualizing the Window</h4>
-        <div class="timeline-viz" style="margin-bottom:0;">
-          <div class="tl-node start">
-            <div class="tl-dot"></div>
-            <div class="tl-label"><strong>Publication</strong><br>Clock starts</div>
+      <div class="scenario-viz">
+        <div class="sv-heading">How the window plays out — five real scenarios</div>
+        <p style="font-size:0.775rem; margin-bottom:1rem;">Publication is the only fixed point. Everything else — how long before publication, when the first rejection lands, when an NOA arrives — varies case by case. Match your application against the row that fits.</p>
+        <div class="sv-axis"><span>6 months after publication</span></div>
+        <div class="sv-rows">
+
+          <div class="sv-scenario">
+            <div class="sv-cap"><strong>1 · First rejection arrives within 6 months.</strong> No change — the window still runs to the 6-month mark, because 6 months is the <em>later</em> date.</div>
+            <div class="sv-track">
+              <span class="sv-seg sv-pre sv-hatch"></span>
+              <span class="sv-dot" title="Publication"></span>
+              <span class="sv-seg sv-solid"></span>
+              <span class="sv-seg sv-open sv-hatch"></span>
+              <span class="sv-fade" style="left:calc(39% + 14px);"></span>
+              <span class="sv-mark oa" style="left:28%;"><span class="sv-mark-label">1st OA</span></span>
+              <span class="sv-mark close" style="left:calc(39% + 14px);"><span class="sv-mark-label">closes</span></span>
+            </div>
           </div>
-          <div class="tl-line"></div>
-          <div class="tl-node mid">
-            <div class="tl-dot"></div>
-            <div class="tl-label"><strong>6 Months</strong><br>Base deadline</div>
+
+          <div class="sv-scenario">
+            <div class="sv-cap"><strong>2 · First rejection arrives after 6 months.</strong> The window stays open past the 6-month mark and closes on the exact day the first Office Action mails — not a fixed offset after it. This is the case people most often get wrong.</div>
+            <div class="sv-track">
+              <span class="sv-seg sv-pre sv-hatch"></span>
+              <span class="sv-dot" title="Publication"></span>
+              <span class="sv-seg sv-solid"></span>
+              <span class="sv-seg sv-open sv-hatch"></span>
+              <span class="sv-fade" style="left:62%;"></span>
+              <span class="sv-mark close" style="left:62%;"><span class="sv-mark-label">1st OA · closes</span></span>
+            </div>
           </div>
-          <div class="tl-line"></div>
-          <div class="tl-node mid">
-            <div class="tl-dot" style="background: var(--warn);"></div>
-            <div class="tl-label"><strong>1st Rejection</strong><br>Extends if later</div>
+
+          <div class="sv-scenario">
+            <div class="sv-cap"><strong>3 · Still pending, no rejection yet.</strong> Silence is not a deadline. Past the 6-month mark with no first Office Action, the window simply stays open — until an OA or NOA lands. Monitor the file wrapper.</div>
+            <div class="sv-track">
+              <span class="sv-seg sv-pre sv-hatch"></span>
+              <span class="sv-dot" title="Publication"></span>
+              <span class="sv-seg sv-solid"></span>
+              <span class="sv-seg sv-open sv-hatch sv-runs-off"></span>
+              <span class="sv-mark today" style="left:58%;"><span class="sv-mark-label">today · still open</span></span>
+            </div>
           </div>
-          <div class="tl-line"></div>
-          <div class="tl-node stop">
-            <div class="tl-dot"></div>
-            <div class="tl-label"><strong style="color:var(--fail);">NOA = STOP</strong><br>Closes immediately</div>
+
+          <div class="sv-scenario">
+            <div class="sv-cap"><strong>4 · Notice of Allowance issues.</strong> A hard stop that overrides everything — it can land anywhere on the timeline, even before the 6-month mark, with no warning. This is why the window is called "brittle."</div>
+            <div class="sv-track">
+              <span class="sv-seg sv-pre sv-hatch"></span>
+              <span class="sv-dot" title="Publication"></span>
+              <span class="sv-seg sv-solid"></span>
+              <span class="sv-seg sv-open sv-hatch"></span>
+              <span class="sv-fade" style="left:30%;"></span>
+              <span class="sv-mark close" style="left:30%;"><span class="sv-mark-label">NOA · hard stop</span></span>
+            </div>
           </div>
+
+          <div class="sv-scenario">
+            <div class="sv-cap"><strong>5 · PCT or priority-claiming application.</strong> Publication happens early (~18 months from the priority date), but examination starts late — so the first OA, and with it the close of the window, often lands <em>years</em> past the 6-month mark. <a href="/timing">Why the PCT window is so much bigger →</a></div>
+            <div class="sv-track">
+              <span class="sv-seg sv-pre sv-hatch"></span>
+              <span class="sv-dot" title="Publication (§ 374 deemed publication for PCT)"></span>
+              <span class="sv-seg sv-solid"></span>
+              <span class="sv-seg sv-open sv-hatch"></span>
+              <span class="sv-fade" style="left:91%;"></span>
+              <span class="sv-mark info" style="left:60%;"><span class="sv-mark-label">national phase entry</span></span>
+              <span class="sv-mark close" style="left:91%;"><span class="sv-mark-label">1st OA · closes</span></span>
+            </div>
+          </div>
+
+        </div>
+        <div class="sv-legend">
+          <span><i class="lg-dot"></i> publication — the fixed anchor</span>
+          <span><i class="lg-solid"></i> the 6-month floor (same in every case)</span>
+          <span><i class="lg-hatch"></i> variable / unbounded time</span>
+          <span><i class="lg-close"></i> window closes</span>
+          <span><i class="lg-guide"></i> 6-month mark</span>
         </div>
       </div>
     </section>
@@ -86,7 +139,7 @@ permalink: /calculator/index.html
               <div class="help-text">Found on the front page of the published application (e.g., US 2024/0123456).</div>
             </div>
             <div class="form-row">
-              <label for="rejDate">First Office Action Date <span class="opt">(Optional)</span></label>
+              <label for="rejDate">First Office Action Date <span style="font-weight:400; color:var(--ink-faint);">(Optional)</span></label>
               <input type="date" id="rejDate">
               <div class="help-text">The mailing date on the first Office Action on the merits. Leave blank if none has issued.</div>
             </div>
@@ -101,9 +154,10 @@ permalink: /calculator/index.html
           </div>
         </div>
       </div>
-      <div class="callout note" style="margin-top: 1rem;">
-        <span class="callout-label">Disclaimer</span>
-        <p>This calculator provides an estimate. Always verify deadlines independently and consult a qualified patent practitioner for time-sensitive filings.</p>
+      <p style="font-size:0.8rem; color:var(--ink-faint); margin-top:1rem;">This calculator provides an estimate. Always verify deadlines independently and consult a qualified patent practitioner for time-sensitive filings.</p>
+      <div class="callout">
+        <span class="callout-label">Claiming an earlier priority date?</span>
+        <p>For applications claiming priority to a provisional, foreign, or PCT filing, the publication clock runs from the <em>earlier priority date</em> while examination runs from the actual US filing date. The result: the first Office Action usually lands well after the 6-month mark, and the "later of" clause — not the 6-month rule — controls the deadline. See <a href="/timing">Strategic Timing</a> for why this window is often years long.</p>
       </div>
     </section>
 
@@ -112,7 +166,7 @@ permalink: /calculator/index.html
       <h3>Publication Date</h3>
       <p>Appears on the face of the published patent application. Also searchable in Google Patents and USPTO Patent Center by application number.</p>
       <h3>First Office Action Date</h3>
-      <p>In <a href="https://ppair-my.uspto.gov" target="_blank" rel="noopener">USPTO Patent Center ↗</a>, under "Image File Wrapper," look for the first document labeled "Non-Final Rejection." The mailing date is printed on its cover.</p>
+      <p>In <a href="https://patentcenter.uspto.gov" target="_blank" rel="noopener">USPTO Patent Center ↗</a>, under "Documents &amp; Transactions," look for the first document labeled "Non-Final Rejection." The mailing date is printed on its cover.</p>
       <h3>Notice of Allowance</h3>
       <p>Also in the Image File Wrapper. If the most recent action is an NOA, the window is closed.</p>
     </section>
@@ -124,9 +178,11 @@ permalink: /calculator/index.html
           <tr><th>Situation</th><th>Effect on Window</th></tr>
         </thead>
         <tbody>
-          <tr><td>Published, no OA yet, within 6 months</td><td class="highlight">Window open. Deadline = pub date + 6 months.</td></tr>
-          <tr><td>First OA issued more than 6 months after publication</td><td class="highlight">Window extended. Deadline = date of first OA.</td></tr>
+          <tr><td>Published, no OA yet, within 6 months</td><td class="highlight">Window open. Deadline = pub date + 6 months (may extend — see next rows).</td></tr>
+          <tr><td>Published, no OA yet, more than 6 months elapsed</td><td class="highlight">Window still open. It closes on the day the first OA (or an NOA) mails.</td></tr>
+          <tr><td>First OA issued more than 6 months after publication</td><td class="highlight">Window ran until the OA date, then closed.</td></tr>
           <tr><td>First OA issued within 6 months of publication</td><td>No extension. Deadline remains pub + 6 months.</td></tr>
+          <tr><td>Application claims earlier priority (provisional, foreign, PCT)</td><td class="highlight">Publication comes early relative to examination — the first-OA prong usually controls. See <a href="/timing">Strategic Timing</a>.</td></tr>
           <tr><td>NOA issued at any point</td><td class="brittle">Window immediately closed.</td></tr>
           <tr><td>Application abandoned</td><td class="brittle">Cannot file.</td></tr>
           <tr><td>Continuation or divisional application</td><td>Each application has its own independent window.</td></tr>
